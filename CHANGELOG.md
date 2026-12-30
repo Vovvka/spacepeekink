@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- SpacePeekInk is now open source under the MIT license
+
 ## 1.0.1
 
 - Installs with Homebrew

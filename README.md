@@ -82,3 +82,7 @@ The [guide](docs/guide.md) has every key, the editor, and the limits.
 
 Each [release](https://github.com/Vovvka/spacepeekink/releases) has the source of that version as `SpacePeekInk-<version>-source.zip`, with
 build instructions in its README. What changed: [CHANGELOG](CHANGELOG.md).
+
+## License
+
+[MIT](LICENSE)
