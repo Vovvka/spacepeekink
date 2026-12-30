@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1
+
+- Installs with Homebrew
+- `spacepeekink update` leaves copies installed by Homebrew to `brew upgrade`
+
 ## 1.0
 
 The first release.

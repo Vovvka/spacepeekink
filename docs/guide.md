@@ -93,6 +93,8 @@ Updates come from this repository's [releases](https://github.com/Vovvka/spacepe
 when Apple notarized it and the same developer signed it as the installed copy. A copy built on your Mac has no developer, so the first time it
 shows who signed the release and asks.
 
+If you installed with Homebrew, update with `brew upgrade --cask vovvka/spacepeekink/spacepeekink` instead.
+
 The app itself has no network access and never looks for updates. SpacePeekInk > Updates from GitHub… opens the
 releases page in your browser.
 

@@ -42,7 +42,14 @@ Needs macOS 14 or later.
    the `spacepeekink` terminal command.
 2. Open SpacePeekInk once. It shows which Finder previews are on, and which other apps preview the same files.
 
-Later, `spacepeekink update` gets the newest version. See [Updates](docs/guide.md#updates).
+Or with [Homebrew](https://brew.sh):
+
+```sh
+brew tap vovvka/spacepeekink https://github.com/Vovvka/spacepeekink
+brew install --cask vovvka/spacepeekink/spacepeekink
+```
+
+Later, `spacepeekink update` gets the newest version, or `brew upgrade` if you used Homebrew. See [Updates](docs/guide.md#updates).
 
 ## Start here
 
